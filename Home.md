@@ -11,7 +11,7 @@
 
 [简介](http://www.jianshu.com/p/492951ca0a54)
 
-[环境](http://www.jianshu.com/p/42d1061776eb)
+[环境](https://github.com/doublezhanc/A-Translate-into-Chinese-of-Google-Material-Design/wiki/%E7%8E%AF%E5%A2%83)
 
 [材料的特性](https://github.com/doublezhanc/A-Translate-into-Chinese-of-Google-Material-Design/wiki/%E6%9D%90%E6%96%99%E7%9A%84%E7%89%B9%E6%80%A7)
 
