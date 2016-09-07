@@ -13,6 +13,6 @@
 
 [环境](http://www.jianshu.com/p/42d1061776eb)
 
-[材料的特性](http://www.jianshu.com/p/c1e79d185eca)
+[材料的特性](https://github.com/doublezhanc/A-Translate-into-Chinese-of-Google-Material-Design/wiki/%E6%9D%90%E6%96%99%E7%9A%84%E7%89%B9%E6%80%A7)
 
 [高度和阴影](http://www.jianshu.com/p/185a4072befb)
