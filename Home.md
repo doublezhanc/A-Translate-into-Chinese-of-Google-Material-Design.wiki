@@ -9,7 +9,7 @@
 
 - Material Design
 
-[简介](http://www.jianshu.com/p/492951ca0a54)
+[简介](https://github.com/doublezhanc/A-Translate-into-Chinese-of-Google-Material-Design/wiki/%E7%AE%80%E4%BB%8B)
 
 [环境](https://github.com/doublezhanc/A-Translate-into-Chinese-of-Google-Material-Design/wiki/%E7%8E%AF%E5%A2%83)
 
